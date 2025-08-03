@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">GasOrAlchool</string>
+    <string name="app_preferences_name">GasOrAlchool</string>
+    <string name="insert_gas_station">Adicione postos na sua lista</string>
+    <string name="list_gas_station_title">Lista de Postos</string>
+    <string name="list_gas_station_without_name">Sem nome</string>
+    <string name="edit_gas_station_button">Editar</string>
+    <string name="delete_gas_station_button">Deletar</string>
+    <string name="gas_station_not_found">Posto não encontrado</string>
+    <string name="calculate_text_submit_button">Calcular</string>
+    <string name="view_on_map">Ver no mapa</string>
+    <string name="ethanol_price_label">Informe o preço do Álcool (R$)</string>
+    <string name="gas_price_label">Informe o preço da Gasolina (R$)</string>
+    <string name="station_name_label">Nome do Posto (se quiser informar)</string>
+    <string name="efficiency_percentage_label">Percentual de eficiência > 75%</string>
+    <string name="fuel_icon_description" translatable="false">Ícone de bomba de combustível</string>
+    <string name="ethanol_better">No momento o Etanol é mais vantajoso</string>
+    <string name="gasoline_better">No momento a Gasolina é mais vantajosa</string>
+    <string name="result">Aqui o resultado</string>
+</resources>
